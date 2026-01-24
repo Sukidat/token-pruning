@@ -7,7 +7,7 @@ IFS=',' read -ra GPULIST <<< "$gpu_list"
 
 CHUNKS=${#GPULIST[@]}
 CKPT="llava-v1.5-7b_${num_tokens_keep}_${choose_batch_size}_${distance_threshold}"
-MODEL=/home/archlab/ztx/DART/liuhaotian/llava-v1.5-7b
+MODEL=liuhaotian/llava-v1.5-7b
 SPLIT="llava_vqav2_mscoco_test-dev2015"
 for IDX in $(seq 0 $((CHUNKS-1))); do
     CUDA_VISIBLE_DEVICES=${GPULIST[$IDX]} python -m llava.eval.model_vqa_loader \

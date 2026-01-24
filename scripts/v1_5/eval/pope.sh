@@ -4,7 +4,7 @@ IFS=',' read -ra GPULIST <<< "$gpu_list"
 CHUNKS=${#GPULIST[@]}
 for IDX in $(seq 0 $((CHUNKS-1))); do
     CUDA_VISIBLE_DEVICES=${GPULIST[$IDX]} python -m llava.eval.model_vqa_loader \
-        --model-path /home/archlab/ztx/DART/liuhaotian/llava-v1.5-7b \
+        --model-path liuhaotian/llava-v1.5-7b \
         --question-file ./playground/data/eval/pope/llava_pope_test.jsonl \
         --image-folder ./playground/data/eval/pope/val2014 \
         --answers-file ./playground/data/eval/pope/answers/llava-v1.5-13b_${IDX}.jsonl \

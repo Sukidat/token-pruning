@@ -7,7 +7,7 @@ IFS=',' read -ra GPULIST <<< "$gpu_list"
 
 CHUNKS=${#GPULIST[@]}
 
-CKPT=/home/archlab/ztx/DART/liuhaotian/llava-v1.5-7b
+CKPT=liuhaotian/llava-v1.5-7b
 MODEL=llava-v1.5-7b
 
 for IDX in $(seq 0 $((CHUNKS-1))); do

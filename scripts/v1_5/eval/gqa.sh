@@ -8,7 +8,7 @@ IFS=',' read -ra GPULIST <<< "$gpu_list"
 CHUNKS=${#GPULIST[@]}
 
 CKPT="llava-v1.5-7b"
-MODEL=/home/archlab/ztx/DART/liuhaotian/llava-v1.5-7b
+MODEL=liuhaotian/llava-v1.5-7b
 SPLIT="llava_gqa_testdev_balanced"
 GQADIR="./playground/data/eval/gqa/"
 
