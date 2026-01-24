@@ -1,0 +1,10 @@
+bash scripts/v1_5/eval/gqa.sh
+bash scripts/v1_5/eval/mmbench.sh
+bash scripts/v1_5/eval/mme.sh
+bash scripts/v1_5/eval/ocrbench.sh
+bash scripts/v1_5/eval/pope.sh
+bash scripts/v1_5/eval/seed.sh
+bash scripts/v1_5/eval/sqa.sh
+bash scripts/v1_5/eval/textvqa.sh
+bash scripts/v1_5/eval/vizwiz.sh
+bash scripts/v1_5/eval/vqav2.sh
