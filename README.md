@@ -16,16 +16,6 @@
 
 Please follow the detailed instruction in [LLaVA-Evaluation](https://github.com/haotian-liu/LLaVA/blob/main/docs/Evaluation.md).
 
-### Qwen2.5-VL
-```bash
- conda create -n TokenPruning_QwenVL python=3.10 -y
- conda activate TokenPruning_QwenVL
- pip install -U transformers==4.55.4
- pip install accelerate qwen-vl-utils[decord]
- pip install flash-attn --no-build-isolation
- cd ../../lmms-eval && pip install -e .
-```
-
 
 ## 🎯 Usage
 ### LLaVA
